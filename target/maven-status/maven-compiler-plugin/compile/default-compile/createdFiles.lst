@@ -1,0 +1,10 @@
+EmptyMapReduce$EmptyMapper.class
+NBMapReduce$NBReducer.class
+KddNBMapReduce$KddNBMapper.class
+NBMapReduce$NBMapper.class
+NBMapReduce.class
+KddNBMapReduce$KddNBReducer.class
+EmptyMapReduce.class
+EmptyMapReduce$EmptyReducer.class
+Application.class
+KddNBMapReduce.class
